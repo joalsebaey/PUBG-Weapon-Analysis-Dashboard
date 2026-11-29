@@ -38,7 +38,7 @@ numpy
 weapon-data-analysis/
 ├── data/
 │   └── pubg-weapon-stats.csv    # Weapon statistics dataset
-├── python_analysis.py           # Main analysis script
+├── python_analysis              # Main analysis script
 └── README.md                    # Project documentation
 ```
 
@@ -46,8 +46,8 @@ weapon-data-analysis/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/weapon-data-analysis.git
-cd weapon-data-analysis
+git clone https://github.com/joalsebaey/PUBG-Weapon-Analysis-Dashboard.git
+cd PUBG-Weapon-Analysis-Dashboard
 ```
 
 2. Install required packages
@@ -57,7 +57,7 @@ pip install pandas matplotlib numpy
 
 3. Run the analysis script
 ```bash
-python python_analysis.py
+python python_analysis
 ```
 
 ## 📸 Sample Visualizations
